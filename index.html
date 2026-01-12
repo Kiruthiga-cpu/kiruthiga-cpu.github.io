@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kiruthiga | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>Hi, I'm Kiruthiga Rajinikanth 👋</h1>
+        <p>B.E CSE Student | Aspiring software Developer</p>
+        <button>View My Work</button>
+    </header>
+
+    <section class="card">
+        <h2>About Me</h2>
+        <p>
+           Hello guys ! Iam kiruthiga Rajinikanth, a passionate computer science and engineering student from R.M.K Engineering college. 
+           I am a very enthusiastic and naughty person , where i always try to learn new things and explore more. I am currently doing preparing for my placements, 
+           where i need to get placed in a good company. thats my main goal right now. although i am a bit childish in nature, i do have a serious side too when it comes
+           to my studies and career. 
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Skills</h2>
+        <div class="skills">
+            <span>C</span>
+            <span>Java</span>
+            <span>Python</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Cloud Basics</span>
+            <span>AWS</span>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Projects</h2>
+        <ul>
+            <li><b>Logical Expression Checker</b> – Checks tautology & contradiction</li>
+            <li><b>Hackathon Project</b> – IIT Hackathon team project</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>Certifications</h2>
+        <ul>
+            <li>College level Quizes</li>
+            <li>Online Internships</li>
+        </ul>
+    </section>
+
+    <section class="card">
+        <h2>Contact</h2>
+        <p>📧 Email: kiruthiga727@gmail.com</p>
+        <p>💻 GitHub: github.com/yourusername</p>
+    </section>
+    <script>
+  const cards = document.querySelectorAll('.card');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('show');
+      }
+    });
+  });
+
+  cards.forEach(card => {
+    observer.observe(card);
+  });
+</script>
+
+
+    <footer>
+        <p>© 2026 Kiruthiga | Designed with ❤️</p>
+    </footer>
+
+</body>
+</html>
